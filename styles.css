@@ -1,0 +1,146 @@
+/* Dark Mode Variables */
+:root {
+    --color-bg-main: #1e1e1e;
+    --color-bg-secondary: #252526;
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #cccccc;
+    --color-accent: #00bcd4; /* Azul cian brillante para acentuar */
+    --color-highlight: #4a4a4a;
+    --color-success: #4caf50;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-main);
+    color: var(--color-text-primary);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--color-bg-secondary);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid var(--color-accent);
+}
+
+h1 {
+    color: var(--color-accent);
+    margin: 0 0 5px 0;
+}
+
+header h2 {
+    color: var(--color-text-primary);
+    margin-top: 5px;
+    font-size: 1.2em;
+}
+
+.info-personal {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #333;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.info-personal p {
+    margin: 5px 0;
+    font-size: 0.9em;
+    color: var(--color-text-secondary);
+}
+
+.info-personal strong {
+    color: var(--color-accent);
+}
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: var(--color-bg-secondary);
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: var(--color-accent);
+    border-bottom: 2px solid var(--color-highlight);
+    padding-bottom: 5px;
+}
+
+.equation {
+    font-size: 1.6em;
+    font-style: italic;
+    background-color: #333;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 20px 0;
+    color: #ff9800; /* Color anaranjado para la fórmula */
+}
+
+#gradiente-calculado, #resultado-dd {
+    background-color: #333;
+    padding: 15px;
+    border-left: 5px solid var(--color-success);
+    font-size: 1.1em;
+    border-radius: 5px;
+}
+
+/* Estilos para la tabla de explicación */
+.simple-explanation {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #383838;
+    border-radius: 8px;
+}
+
+.simple-explanation h3 {
+    color: var(--color-accent);
+    margin-top: 0;
+    border-bottom: 1px solid #555;
+    padding-bottom: 5px;
+}
+
+.explanation-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.explanation-table th, .explanation-table td {
+    border: 1px solid #555;
+    padding: 10px;
+    text-align: left;
+}
+
+.explanation-table th {
+    background-color: #444;
+    color: var(--color-accent);
+}
+
+.explanation-table td {
+    color: var(--color-text-primary);
+}
+
+#diagrama-imagen {
+    text-align: center;
+    padding: 15px;
+    border: 1px solid var(--color-highlight);
+    border-radius: 8px;
+    margin: 15px auto;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+    color: var(--color-text-secondary);
+    border-top: 1px solid var(--color-highlight);
+}

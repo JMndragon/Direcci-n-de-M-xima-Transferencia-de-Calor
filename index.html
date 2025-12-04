@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 Ejercicio 16: Control de Calor (Dark Mode)</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <script type="text/javascript" id="MathJax-script" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Ejercicio 16: Dirección de Máxima Transferencia de Calor</h1>
+        <h2>Aplicación: Cómo enfriar un chip al máximo</h2>
+        <div class="info-personal">
+            <p><strong>Alumno:</strong> Jonathan Tonathiu Mondragon Albarran</p>
+            <p><strong>Grupo:</strong> 141</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="problema">
+            <h2>El Problema del Calor</h2>
+            <p>Imagina que la temperatura de un chip (PCB) está representada por esta fórmula compleja (la función de temperatura):</p>
+            
+            <div id="ecuacion-temperatura" class="equation">
+                \( T(x, y, z) = 2x^2 y + \sqrt{y z} \)
+            </div>
+            <p>Nuestro objetivo es saber **hacia dónde va el calor** para poderlo contrarrestar de la manera más eficiente posible.</p>
+        </section>
+
+        <hr>
+
+        <section id="calculo">
+            <h2>Paso 1: ¿Hacia dónde va el Calor? (El Gradiente \( \nabla T \))</h2>
+            <p>El Gradiente (\( \nabla T \)) es la herramienta matemática que actúa como una **brújula del calor**. Siempre apunta a la **dirección donde la temperatura sube más rápido**.</p>
+            
+            <div id="gradiente-calculado">
+                </div>
+
+            <div class="simple-explanation">
+                <h3>➡️ La Explicación del Vector de Empuje (\( \nabla T \)):</h3>
+                <p>El resultado es un **Vector de Empuje** con tres componentes, que nos dice cuánto "empuja" el calor en las tres direcciones (X, Y, Z) en cualquier punto del chip:</p>
+                
+                <table class="explanation-table">
+                    <thead>
+                        <tr>
+                            <th>Componente</th>
+                            <th>Fórmula</th>
+                            <th>Significado Simple</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Eje X (Largo)</td>
+                            <td>\( 4xy \)</td>
+                            <td>El **empuje del calor** a lo largo del chip.</td>
+                        </tr>
+                        <tr>
+                            <td>Eje Y (Ancho)</td>
+                            <td>\( 2x^2 + \frac{1}{2} \sqrt{\frac{z}{y}} \)</td>
+                            <td>El **empuje del calor** a lo ancho (hacia el disipador).</td>
+                        </tr>
+                        <tr>
+                            <td>Eje Z (Altura)</td>
+                            <td>\( \frac{1}{2} \sqrt{\frac{y}{z}} \)</td>
+                            <td>El **empuje del calor** hacia arriba, *saliendo* del chip.</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Al juntar estos tres empujes, obtenemos la **dirección exacta del máximo calentamiento**. ¡Este es el vector que debemos contrarrestar!</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="derivada-direccional">
+            <h2>Paso 2: ¿Dónde poner el Ventilador? (Derivada Direccional)</h2>
+            <p>La **Derivada Direccional** nos dice qué tan efectivo es el ventilador si lo pones en una dirección específica (\( \mathbf{u} \)).</p>
+            <div id="resultado-dd">
+                </div>
+        </section>
+
+        <hr>
+
+        <section id="simulacion-conceptual">
+            <h2>🔥 Concepto Clave: Máxima Disipación</h2>
+            <p>El Gradiente (calor, rojo) y el Flujo del Ventilador (aire, azul) **deben ser opuestos** para una disipación máxima. Aquí se muestra el **Disipador** sobre el **CPU**:</p>
+            
+            <div id="diagrama-imagen">
+                <img src="discipador.jpg" alt="Diagrama conceptual de la disipación de calor de un CPU con flujo de aire." style="max-width: 100%; height: auto; border-radius: 8px;">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Diseño Térmico y Cálculo Multivariable</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
